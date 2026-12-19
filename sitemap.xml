@@ -165,5 +165,13 @@
     <loc>https://sayheyshubh.netlify.app/lifescience-years</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://sayheyshubh.netlify.app/lifescience-first-year</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sayheyshubh.netlify.app/lifescience-first-semester</loc>
+    <priority>0.7</priority>
+  </url>
 
 </urlset>
