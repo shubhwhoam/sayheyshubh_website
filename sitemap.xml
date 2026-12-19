@@ -25,7 +25,15 @@
   </url>
   <url>
     <loc>https://sayheyshubh.netlify.app/privacy-policy</loc>
-    <priority>0.5</priority>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://sayheyshubh.netlify.app/terms</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://sayheyshubh.netlify.app/refund-policy</loc>
+    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://sayheyshubh.netlify.app/notes</loc>
